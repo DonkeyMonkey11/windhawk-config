@@ -13,7 +13,7 @@ Backup dos módulos, fontes e **configurações** do Windhawk do Donkey.
 | `Settings/windhawk-mods-settings.json` | Valores de configuração de todos os módulos (o que o Windhawk guarda em `HKLM\SOFTWARE\Windhawk\Engine\Mods\<id>\Settings`) |
 | `Settings/restore-windhawk-settings.ps1` | Script que reaplica os valores do JSON e reinicia o Windhawk |
 | `mod-storage/` | Dados gravados pelos módulos em `%ProgramData%\Windhawk\Engine\ModsWritable\mod-storage\` (separadores da barra, tema do icon-resource-redirect) |
-| `UIData/` | Cache da interface do Windhawk (não precisa restaurar) |
+| ~~`UIData/`~~ | Removido: era só cache do editor do Windhawk (52 MB) |
 | `userprofile.json` | Lista de módulos e versões instaladas |
 
 ## Módulos instalados (21)

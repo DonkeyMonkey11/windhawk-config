@@ -1,0 +1,3 @@
+# Cache e lixo do editor do Windhawk (nao faz parte do backup)
+UIData/
+*.log
