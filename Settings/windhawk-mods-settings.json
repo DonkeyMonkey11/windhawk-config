@@ -1,0 +1,844 @@
+﻿{
+    "alt-tab-flip-3d":  {
+                            "allMonitorsKey":  {
+                                                   "value":  "leftOf1",
+                                                   "type":  "string"
+                                               },
+                            "animationDuration":  {
+                                                      "value":  420,
+                                                      "type":  "dword"
+                                                  },
+                            "background":  {
+                                               "value":  "blur",
+                                               "type":  "string"
+                                           },
+                            "blurAmount":  {
+                                               "value":  20,
+                                               "type":  "dword"
+                                           },
+                            "closeButton":  {
+                                                "value":  1,
+                                                "type":  "dword"
+                                            },
+                            "currentMonitorOnly":  {
+                                                       "value":  0,
+                                                       "type":  "dword"
+                                                   },
+                            "customFrameRate":  {
+                                                    "value":  144,
+                                                    "type":  "dword"
+                                                },
+                            "depth":  {
+                                          "value":  100,
+                                          "type":  "dword"
+                                      },
+                            "dimOpacity":  {
+                                               "value":  25,
+                                               "type":  "dword"
+                                           },
+                            "excludedApps[0]":  {
+                                                    "value":  "",
+                                                    "type":  "string"
+                                                },
+                            "extraShortcuts[0].shortcut":  {
+                                                               "value":  "winCtrlTab",
+                                                               "type":  "string"
+                                                           },
+                            "extraShortcuts[0].style":  {
+                                                            "value":  "same",
+                                                            "type":  "string"
+                                                        },
+                            "flipSpeed":  {
+                                              "value":  100,
+                                              "type":  "dword"
+                                          },
+                            "frameRate":  {
+                                              "value":  "screen",
+                                              "type":  "string"
+                                          },
+                            "hdr":  {
+                                        "value":  1,
+                                        "type":  "dword"
+                                    },
+                            "hideBars":  {
+                                             "value":  1,
+                                             "type":  "dword"
+                                         },
+                            "includeMinimized":  {
+                                                     "value":  1,
+                                                     "type":  "dword"
+                                                 },
+                            "liveContent":  {
+                                                "value":  "all",
+                                                "type":  "string"
+                                            },
+                            "managerHiddenWindows":  {
+                                                         "value":  0,
+                                                         "type":  "dword"
+                                                     },
+                            "maxWindows":  {
+                                               "value":  20,
+                                               "type":  "dword"
+                                           },
+                            "middleClickClose":  {
+                                                     "value":  1,
+                                                     "type":  "dword"
+                                                 },
+                            "minimizedContent":  {
+                                                     "value":  1,
+                                                     "type":  "dword"
+                                                 },
+                            "monitor":  {
+                                            "value":  "cursor",
+                                            "type":  "string"
+                                        },
+                            "shadows":  {
+                                            "value":  1,
+                                            "type":  "dword"
+                                        },
+                            "shortcut":  {
+                                             "value":  "altTab",
+                                             "type":  "string"
+                                         },
+                            "showDelay":  {
+                                              "value":  90,
+                                              "type":  "dword"
+                                          },
+                            "showOnSecondTab":  {
+                                                    "value":  0,
+                                                    "type":  "dword"
+                                                },
+                            "showTitle":  {
+                                              "value":  1,
+                                              "type":  "dword"
+                                          },
+                            "stackSpacing":  {
+                                                 "value":  100,
+                                                 "type":  "dword"
+                                             },
+                            "stickyShortcut":  {
+                                                   "value":  1,
+                                                   "type":  "dword"
+                                               },
+                            "style":  {
+                                          "value":  "flip3d",
+                                          "type":  "string"
+                                      },
+                            "tiltAngle":  {
+                                              "value":  30,
+                                              "type":  "dword"
+                                          },
+                            "titlePosition":  {
+                                                  "value":  "bottom",
+                                                  "type":  "string"
+                                              },
+                            "virtualDesktops":  {
+                                                    "value":  "windows",
+                                                    "type":  "string"
+                                                },
+                            "windowSize":  {
+                                               "value":  100,
+                                               "type":  "dword"
+                                           },
+                            "winTabStyle":  {
+                                                "value":  "same",
+                                                "type":  "string"
+                                            }
+                        },
+    "custom-corner-radius":  {
+                                 "excludedPrograms[0]":  {
+                                                             "value":  "",
+                                                             "type":  "string"
+                                                         },
+                                 "perCornerRadius":  {
+                                                         "value":  "",
+                                                         "type":  "string"
+                                                     },
+                                 "radius":  {
+                                                "value":  14,
+                                                "type":  "dword"
+                                            },
+                                 "roundMaximizedAndSnapped":  {
+                                                                  "value":  "none",
+                                                                  "type":  "string"
+                                                              },
+                                 "smallRadius":  {
+                                                     "value":  8,
+                                                     "type":  "dword"
+                                                 },
+                                 "tooltipRadius":  {
+                                                       "value":  4294967295,
+                                                       "type":  "string"
+                                                   }
+                             },
+    "dark-menus":  {
+                       "AppMode":  {
+                                       "value":  "ForceDark",
+                                       "type":  "string"
+                                   },
+                       "TranslucentFlyoutsFix":  {
+                                                     "value":  0,
+                                                     "type":  "dword"
+                                                 }
+                   },
+    "explorer-details-better-file-sizes":  {
+                                               "calculateFolderSizes":  {
+                                                                            "value":  "disabled",
+                                                                            "type":  "string"
+                                                                        },
+                                               "disableKbOnlySizes":  {
+                                                                          "value":  1,
+                                                                          "type":  "dword"
+                                                                      },
+                                               "sortSizesMixFolders":  {
+                                                                           "value":  1,
+                                                                           "type":  "dword"
+                                                                       },
+                                               "useIecTerms":  {
+                                                                   "value":  0,
+                                                                   "type":  "dword"
+                                                               }
+                                           },
+    "file-operation-styler":  {
+                                  "customization.colors.accentOverride":  {
+                                                                              "value":  "",
+                                                                              "type":  "string"
+                                                                          },
+                                  "customization.colors.backgroundOverride":  {
+                                                                                  "value":  "",
+                                                                                  "type":  "string"
+                                                                              },
+                                  "customization.colors.inactiveOverride":  {
+                                                                                "value":  "",
+                                                                                "type":  "string"
+                                                                            },
+                                  "customization.colors.primaryTextOverride":  {
+                                                                                   "value":  "",
+                                                                                   "type":  "string"
+                                                                               },
+                                  "customization.colors.secondaryTextOverride":  {
+                                                                                     "value":  "",
+                                                                                     "type":  "string"
+                                                                                 },
+                                  "customization.enabled":  {
+                                                                "value":  0,
+                                                                "type":  "dword"
+                                                            },
+                                  "customization.footerColor":  {
+                                                                    "value":  "",
+                                                                    "type":  "string"
+                                                                },
+                                  "customization.footerColorPreset":  {
+                                                                          "value":  "theme",
+                                                                          "type":  "string"
+                                                                      },
+                                  "customization.footerStyle":  {
+                                                                    "value":  "glass",
+                                                                    "type":  "string"
+                                                                },
+                                  "customization.glassEffect":  {
+                                                                    "value":  "acrylic",
+                                                                    "type":  "string"
+                                                                },
+                                  "customization.glassTint":  {
+                                                                  "value":  "#000000",
+                                                                  "type":  "string"
+                                                              },
+                                  "customization.glassTintStrength":  {
+                                                                          "value":  0,
+                                                                          "type":  "dword"
+                                                                      },
+                                  "customization.preset":  {
+                                                               "value":  "blueDark",
+                                                               "type":  "string"
+                                                           },
+                                  "customization.style.circleThickness":  {
+                                                                              "value":  7,
+                                                                              "type":  "dword"
+                                                                          },
+                                  "customization.style.progressThickness":  {
+                                                                                "value":  8,
+                                                                                "type":  "dword"
+                                                                            },
+                                  "customization.text.bodySize":  {
+                                                                      "value":  11,
+                                                                      "type":  "dword"
+                                                                  },
+                                  "customization.text.customFont":  {
+                                                                        "value":  "",
+                                                                        "type":  "string"
+                                                                    },
+                                  "customization.text.fontPreset":  {
+                                                                        "value":  "default",
+                                                                        "type":  "string"
+                                                                    },
+                                  "customization.text.percentSize":  {
+                                                                         "value":  26,
+                                                                         "type":  "dword"
+                                                                     },
+                                  "customization.text.summarySize":  {
+                                                                         "value":  23,
+                                                                         "type":  "dword"
+                                                                     },
+                                  "hideSmallControlButtons":  {
+                                                                  "value":  0,
+                                                                  "type":  "dword"
+                                                              },
+                                  "hideTitleBarPercentage":  {
+                                                                 "value":  0,
+                                                                 "type":  "dword"
+                                                             },
+                                  "showCurrentFileProgressBar":  {
+                                                                     "value":  1,
+                                                                     "type":  "dword"
+                                                                 }
+                              },
+    "icon-resource-redirect":  {
+                                   "allResourceRedirect":  {
+                                                               "value":  0,
+                                                               "type":  "dword"
+                                                           },
+                                   "disableThumbnails":  {
+                                                             "value":  0,
+                                                             "type":  "dword"
+                                                         },
+                                   "iconTheme":  {
+                                                     "value":  "macOS DarkMode|themes/icons/niivu/macOS%20Dark%20Mode.zip",
+                                                     "type":  "string"
+                                                 },
+                                   "redirectionResourcePaths[0].original":  {
+                                                                                "value":  "C:\\Program Files\\WindowsApps\\Claude_2.2553.13.0_x64__pzs8sxrjxfjjc\\app\\Claude.exe",
+                                                                                "type":  "string"
+                                                                            },
+                                   "redirectionResourcePaths[0].redirect":  {
+                                                                                "value":  "C:\\Users\\Rodrigo\\AppData\\Local\\ClaudeIcon\\Claude.ico",
+                                                                                "type":  "string"
+                                                                            },
+                                   "themeFolder":  {
+                                                       "value":  "",
+                                                       "type":  "string"
+                                                   },
+                                   "themePaths[0]":  {
+                                                         "value":  "",
+                                                         "type":  "string"
+                                                     }
+                               },
+    "instant-taskbar-thumbnail-previews":  {
+                                               "aimAnchorHeightPercent":  {
+                                                                              "value":  100,
+                                                                              "type":  "dword"
+                                                                          },
+                                               "aimTowardPreviews":  {
+                                                                         "value":  0,
+                                                                         "type":  "dword"
+                                                                     },
+                                               "closeDelayMs":  {
+                                                                    "value":  1,
+                                                                    "type":  "dword"
+                                                                },
+                                               "closeOnOutsideClick":  {
+                                                                           "value":  0,
+                                                                           "type":  "dword"
+                                                                       },
+                                               "closeOnStartButtonHover":  {
+                                                                               "value":  0,
+                                                                               "type":  "dword"
+                                                                           },
+                                               "delayMs":  {
+                                                               "value":  1,
+                                                               "type":  "dword"
+                                                           },
+                                               "thumbnailRemovalDelayMs":  {
+                                                                               "value":  500,
+                                                                               "type":  "dword"
+                                                                           }
+                                           },
+    "internet-status-indicator":  {
+                                      "checkInterval":  {
+                                                            "value":  5000,
+                                                            "type":  "dword"
+                                                        },
+                                      "connectedColorB":  {
+                                                              "value":  0,
+                                                              "type":  "dword"
+                                                          },
+                                      "connectedColorG":  {
+                                                              "value":  255,
+                                                              "type":  "dword"
+                                                          },
+                                      "connectedColorR":  {
+                                                              "value":  0,
+                                                              "type":  "dword"
+                                                          },
+                                      "disconnectedColorB":  {
+                                                                 "value":  0,
+                                                                 "type":  "dword"
+                                                             },
+                                      "disconnectedColorG":  {
+                                                                 "value":  0,
+                                                                 "type":  "dword"
+                                                             },
+                                      "disconnectedColorR":  {
+                                                                 "value":  255,
+                                                                 "type":  "dword"
+                                                             },
+                                      "iconShape":  {
+                                                        "value":  0,
+                                                        "type":  "dword"
+                                                    },
+                                      "iconSize":  {
+                                                       "value":  16,
+                                                       "type":  "dword"
+                                                   },
+                                      "logVerbose":  {
+                                                         "value":  1,
+                                                         "type":  "dword"
+                                                     },
+                                      "secondaryHost":  {
+                                                            "value":  "1.1.1.1",
+                                                            "type":  "string"
+                                                        },
+                                      "showTrayIcon":  {
+                                                           "value":  1,
+                                                           "type":  "dword"
+                                                       },
+                                      "targetHost":  {
+                                                         "value":  "8.8.8.8",
+                                                         "type":  "string"
+                                                     },
+                                      "timeout":  {
+                                                      "value":  3000,
+                                                      "type":  "dword"
+                                                  }
+                                  },
+    "mac-magnifying-cursor":  {
+                                  "lerpSpeedDownPercent":  {
+                                                               "value":  15,
+                                                               "type":  "dword"
+                                                           },
+                                  "lerpSpeedUpPercent":  {
+                                                             "value":  40,
+                                                             "type":  "dword"
+                                                         },
+                                  "maxScalePercent":  {
+                                                          "value":  400,
+                                                          "type":  "dword"
+                                                      },
+                                  "shakeThreshold":  {
+                                                         "value":  2500,
+                                                         "type":  "dword"
+                                                     }
+                              },
+    "macos-minimize-animation":  {
+                                     "close_animation":  {
+                                                             "value":  1,
+                                                             "type":  "dword"
+                                                         },
+                                     "close_direction":  {
+                                                             "value":  "up",
+                                                             "type":  "string"
+                                                         },
+                                     "duration_ms":  {
+                                                         "value":  450,
+                                                         "type":  "dword"
+                                                     },
+                                     "engine":  {
+                                                    "value":  "modern",
+                                                    "type":  "string"
+                                                },
+                                     "excluded_programs[0]":  {
+                                                                  "value":  "",
+                                                                  "type":  "string"
+                                                              },
+                                     "hide_as_close":  {
+                                                           "value":  0,
+                                                           "type":  "dword"
+                                                       },
+                                     "launch_animation":  {
+                                                              "value":  1,
+                                                              "type":  "dword"
+                                                          },
+                                     "multi_monitor":  {
+                                                           "value":  0,
+                                                           "type":  "dword"
+                                                       },
+                                     "open_animation":  {
+                                                            "value":  1,
+                                                            "type":  "dword"
+                                                        },
+                                     "tile_count":  {
+                                                        "value":  35,
+                                                        "type":  "dword"
+                                                    },
+                                     "unhide_duration_ms":  {
+                                                                "value":  450,
+                                                                "type":  "dword"
+                                                            },
+                                     "unhide_taskbar":  {
+                                                            "value":  1,
+                                                            "type":  "dword"
+                                                        }
+                                 },
+    "notifications-placement":  {
+                                    "animationDirection":  {
+                                                               "value":  "automatic",
+                                                               "type":  "string"
+                                                           },
+                                    "horizontalDistanceFromScreenEdge":  {
+                                                                             "value":  0,
+                                                                             "type":  "dword"
+                                                                         },
+                                    "horizontalPlacement":  {
+                                                                "value":  "right",
+                                                                "type":  "string"
+                                                            },
+                                    "monitor":  {
+                                                    "value":  1,
+                                                    "type":  "dword"
+                                                },
+                                    "monitorInterfaceName":  {
+                                                                 "value":  "",
+                                                                 "type":  "string"
+                                                             },
+                                    "verticalDistanceFromScreenEdge":  {
+                                                                           "value":  0,
+                                                                           "type":  "dword"
+                                                                       },
+                                    "verticalPlacement":  {
+                                                              "value":  "top",
+                                                              "type":  "string"
+                                                          }
+                                },
+    "taskbar-dock-animation":  {
+                                   "AnimationType":  {
+                                                         "value":  0,
+                                                         "type":  "dword"
+                                                     },
+                                   "BounceDelay":  {
+                                                       "value":  500,
+                                                       "type":  "dword"
+                                                   },
+                                   "DisableBounce":  {
+                                                         "value":  0,
+                                                         "type":  "dword"
+                                                     },
+                                   "DisableVerticalBounce":  {
+                                                                 "value":  0,
+                                                                 "type":  "dword"
+                                                             },
+                                   "EffectRadius":  {
+                                                        "value":  100,
+                                                        "type":  "dword"
+                                                    },
+                                   "ExcludeSystemButtonsMode":  {
+                                                                    "value":  0,
+                                                                    "type":  "dword"
+                                                                },
+                                   "FocusDuration":  {
+                                                         "value":  150,
+                                                         "type":  "dword"
+                                                     },
+                                   "LerpSpeed":  {
+                                                     "value":  60,
+                                                     "type":  "dword"
+                                                 },
+                                   "MaxScale":  {
+                                                    "value":  120,
+                                                    "type":  "dword"
+                                                },
+                                   "MirrorForTopTaskbar":  {
+                                                               "value":  0,
+                                                               "type":  "dword"
+                                                           },
+                                   "SpacingFactor":  {
+                                                         "value":  50,
+                                                         "type":  "dword"
+                                                     },
+                                   "TaskbarLabelsMode":  {
+                                                             "value":  0,
+                                                             "type":  "dword"
+                                                         }
+                               },
+    "taskbar-icon-separators":  {
+                                    "customIcon":  {
+                                                       "value":  "",
+                                                       "type":  "string"
+                                                   },
+                                    "iconAlpha":  {
+                                                      "value":  173,
+                                                      "type":  "dword"
+                                                  },
+                                    "iconBrightness":  {
+                                                           "value":  168,
+                                                           "type":  "dword"
+                                                       },
+                                    "iconRotation":  {
+                                                         "value":  0,
+                                                         "type":  "dword"
+                                                     },
+                                    "interactionMode":  {
+                                                            "value":  "contextMenu",
+                                                            "type":  "string"
+                                                        },
+                                    "width":  {
+                                                  "value":  20,
+                                                  "type":  "dword"
+                                              }
+                                },
+    "taskbar-icon-size":  {
+                              "IconSize":  {
+                                               "value":  40,
+                                               "type":  "dword"
+                                           },
+                              "IconSizeSmall":  {
+                                                    "value":  16,
+                                                    "type":  "dword"
+                                                },
+                              "TaskbarButtonWidth":  {
+                                                         "value":  55,
+                                                         "type":  "dword"
+                                                     },
+                              "TaskbarButtonWidthSmall":  {
+                                                              "value":  32,
+                                                              "type":  "dword"
+                                                          },
+                              "TaskbarHeight":  {
+                                                    "value":  65,
+                                                    "type":  "dword"
+                                                }
+                          },
+    "taskbar-volume-control":  {
+                                   "additionalScrollRegions":  {
+                                                                   "value":  "",
+                                                                   "type":  "string"
+                                                               },
+                                   "ctrlScrollVolumeChange":  {
+                                                                  "value":  0,
+                                                                  "type":  "dword"
+                                                              },
+                                   "fullScreenScrolling":  {
+                                                               "value":  "disabled",
+                                                               "type":  "string"
+                                                           },
+                                   "middleClickToMute":  {
+                                                             "value":  1,
+                                                             "type":  "dword"
+                                                         },
+                                   "noAutomaticMuteToggle":  {
+                                                                 "value":  0,
+                                                                 "type":  "dword"
+                                                             },
+                                   "oldTaskbarOnWin11":  {
+                                                             "value":  0,
+                                                             "type":  "dword"
+                                                         },
+                                   "scrollAnywhereKeys.alt":  {
+                                                                  "value":  0,
+                                                                  "type":  "dword"
+                                                              },
+                                   "scrollAnywhereKeys.ctrl":  {
+                                                                   "value":  0,
+                                                                   "type":  "dword"
+                                                               },
+                                   "scrollAnywhereKeys.shift":  {
+                                                                    "value":  0,
+                                                                    "type":  "dword"
+                                                                },
+                                   "scrollAnywhereKeys.win":  {
+                                                                  "value":  0,
+                                                                  "type":  "dword"
+                                                              },
+                                   "scrollArea":  {
+                                                      "value":  "taskbar",
+                                                      "type":  "string"
+                                                  },
+                                   "volumeChangeStep":  {
+                                                            "value":  2,
+                                                            "type":  "dword"
+                                                        },
+                                   "volumeIndicator":  {
+                                                           "value":  "win11",
+                                                           "type":  "string"
+                                                       }
+                               },
+    "windows-11-file-explorer-styler":  {
+                                            "backgroundTranslucentEffect":  {
+                                                                                "value":  "",
+                                                                                "type":  "string"
+                                                                            },
+                                            "backgroundTranslucentEffectRegion":  {
+                                                                                      "value":  "",
+                                                                                      "type":  "string"
+                                                                                  },
+                                            "controlStyles[0].styles[0]":  {
+                                                                               "value":  "",
+                                                                               "type":  "string"
+                                                                           },
+                                            "controlStyles[0].target":  {
+                                                                            "value":  "",
+                                                                            "type":  "string"
+                                                                        },
+                                            "explorerFrameContainerHeight":  {
+                                                                                 "value":  0,
+                                                                                 "type":  "dword"
+                                                                             },
+                                            "styleConstants[0]":  {
+                                                                      "value":  "",
+                                                                      "type":  "string"
+                                                                  },
+                                            "theme":  {
+                                                          "value":  "MicaBar",
+                                                          "type":  "string"
+                                                      },
+                                            "themeResourceVariables[0]":  {
+                                                                              "value":  "",
+                                                                              "type":  "string"
+                                                                          },
+                                            "xamlDiagnosticsHandling":  {
+                                                                            "value":  "alert",
+                                                                            "type":  "string"
+                                                                        }
+                                        },
+    "windows-11-notification-center-styler":  {
+                                                  "controlStyles[0].styles[0]":  {
+                                                                                     "value":  "",
+                                                                                     "type":  "string"
+                                                                                 },
+                                                  "controlStyles[0].target":  {
+                                                                                  "value":  "",
+                                                                                  "type":  "string"
+                                                                              },
+                                                  "styleConstants[0]":  {
+                                                                            "value":  "",
+                                                                            "type":  "string"
+                                                                        },
+                                                  "theme":  {
+                                                                "value":  "Matter",
+                                                                "type":  "string"
+                                                            },
+                                                  "themeResourceVariables[0]":  {
+                                                                                    "value":  "",
+                                                                                    "type":  "string"
+                                                                                }
+                                              },
+    "windows-11-start-menu-styler":  {
+                                         "controlStyles[0].styles[0]":  {
+                                                                            "value":  "",
+                                                                            "type":  "string"
+                                                                        },
+                                         "controlStyles[0].target":  {
+                                                                         "value":  "",
+                                                                         "type":  "string"
+                                                                     },
+                                         "disableNewStartMenuLayout":  {
+                                                                           "value":  "",
+                                                                           "type":  "string"
+                                                                       },
+                                         "styleConstants[0]":  {
+                                                                   "value":  "",
+                                                                   "type":  "string"
+                                                               },
+                                         "theme":  {
+                                                       "value":  "Down Aero",
+                                                       "type":  "string"
+                                                   },
+                                         "themeResourceVariables[0]":  {
+                                                                           "value":  "",
+                                                                           "type":  "string"
+                                                                       },
+                                         "webContentCustomJs":  {
+                                                                    "value":  "",
+                                                                    "type":  "string"
+                                                                },
+                                         "webContentStyles[0].styles[0]":  {
+                                                                               "value":  "",
+                                                                               "type":  "string"
+                                                                           },
+                                         "webContentStyles[0].target":  {
+                                                                            "value":  "",
+                                                                            "type":  "string"
+                                                                        }
+                                     },
+    "windows-11-taskbar-styler":  {
+                                      "clickThroughTaskbar":  {
+                                                                  "value":  0,
+                                                                  "type":  "dword"
+                                                              },
+                                      "controlStyles[0].styles[0]":  {
+                                                                         "value":  "Background:=\u003cImageBrush Stretch=\"Uniform\" ImageSource=\"C:\\Users\\Rodrigo\\atom-windows-256.png\"/\u003e",
+                                                                         "type":  "string"
+                                                                     },
+                                      "controlStyles[0].target":  {
+                                                                      "value":  "Taskbar.ExperienceToggleButton#LaunchListButton[AutomationProperties.AutomationId=StartButton] \u003e Taskbar.TaskListButtonPanel \u003e Grid \u003e Border#BackgroundElement",
+                                                                      "type":  "string"
+                                                                  },
+                                      "controlStyles[1].styles[0]":  {
+                                                                         "value":  "Visibility=Collapsed",
+                                                                         "type":  "string"
+                                                                     },
+                                      "controlStyles[1].target":  {
+                                                                      "value":  "Taskbar.ExperienceToggleButton#LaunchListButton[AutomationProperties.AutomationId=StartButton] \u003e Taskbar.TaskListButtonPanel \u003e Grid \u003e Microsoft.UI.Xaml.Controls.AnimatedVisualPlayer#Icon",
+                                                                      "type":  "string"
+                                                                  },
+                                      "controlStyles[2].styles[0]":  {
+                                                                         "value":  "Background@InactiveNormal_SearchIcon:=\u003cImageBrush Stretch=\"Uniform\" ImageSource=\"C:\\Users\\Rodrigo\\lupa-neon.png\"/\u003e",
+                                                                         "type":  "string"
+                                                                     },
+                                      "controlStyles[2].styles[1]":  {
+                                                                         "value":  "Background@InactivePointerOver_SearchIcon:=\u003cImageBrush Stretch=\"Uniform\" ImageSource=\"C:\\Users\\Rodrigo\\lupa-neon.png\"/\u003e",
+                                                                         "type":  "string"
+                                                                     },
+                                      "controlStyles[2].styles[2]":  {
+                                                                         "value":  "Background@InactivePressed_SearchIcon:=\u003cImageBrush Stretch=\"Uniform\" ImageSource=\"C:\\Users\\Rodrigo\\lupa-neon.png\"/\u003e",
+                                                                         "type":  "string"
+                                                                     },
+                                      "controlStyles[2].styles[3]":  {
+                                                                         "value":  "Background@ActiveNormal_SearchIcon:=\u003cImageBrush Stretch=\"Uniform\" ImageSource=\"C:\\Users\\Rodrigo\\lupa-neon.png\"/\u003e",
+                                                                         "type":  "string"
+                                                                     },
+                                      "controlStyles[2].styles[4]":  {
+                                                                         "value":  "Background@ActivePointerOver_SearchIcon:=\u003cImageBrush Stretch=\"Uniform\" ImageSource=\"C:\\Users\\Rodrigo\\lupa-neon.png\"/\u003e",
+                                                                         "type":  "string"
+                                                                     },
+                                      "controlStyles[2].styles[5]":  {
+                                                                         "value":  "Background@ActivePressed_SearchIcon:=\u003cImageBrush Stretch=\"Uniform\" ImageSource=\"C:\\Users\\Rodrigo\\lupa-neon.png\"/\u003e",
+                                                                         "type":  "string"
+                                                                     },
+                                      "controlStyles[2].target":  {
+                                                                      "value":  "Taskbar.SearchBoxButton \u003e Taskbar.TaskListButtonPanel@CommonStates \u003e Border#BackgroundElement",
+                                                                      "type":  "string"
+                                                                  },
+                                      "controlStyles[3].styles[0]":  {
+                                                                         "value":  "Visibility=Collapsed",
+                                                                         "type":  "string"
+                                                                     },
+                                      "controlStyles[3].target":  {
+                                                                      "value":  "Windows.UI.Xaml.Controls.FontIcon#SearchBoxFontIcon",
+                                                                      "type":  "string"
+                                                                  },
+                                      "resourceVariables[0].value":  {
+                                                                         "value":  "",
+                                                                         "type":  "string"
+                                                                     },
+                                      "resourceVariables[0].variableKey":  {
+                                                                               "value":  "",
+                                                                               "type":  "string"
+                                                                           },
+                                      "styleConstants[0]":  {
+                                                                "value":  "",
+                                                                "type":  "string"
+                                                            },
+                                      "theme":  {
+                                                    "value":  "SimplyTransparent",
+                                                    "type":  "string"
+                                                },
+                                      "themeResourceVariables[0]":  {
+                                                                        "value":  "",
+                                                                        "type":  "string"
+                                                                    },
+                                      "xamlDiagnosticsHandling":  {
+                                                                      "value":  "alert",
+                                                                      "type":  "string"
+                                                                  }
+                                  }
+}
